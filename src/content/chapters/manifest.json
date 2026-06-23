@@ -1,0 +1,255 @@
+[
+  {
+    "id": "01-tegi-tekst-semantika",
+    "title": "Теги, текст и семантика: как HTML «держит смысл»",
+    "eyebrow": "Глава 1 / 5",
+    "lede": "Эта глава отвечает на вопрос: <em>как сделать так, чтобы страница оставалась понятной без стилей и без мыши</em>. Мы опираемся на вашу папку <code>../../../html/01-urok-tegi-i-semantika-teksta/</code>, но текст здесь — отдельная полноценная методичка: с определениями, таблицами, примерами и практикой.",
+    "duration": "3–6 часов",
+    "toc": [
+      {
+        "id": "sec-why",
+        "title": "Зачем семантика в реальной жизни"
+      },
+      {
+        "id": "sec-doc",
+        "title": "Каркас документа"
+      },
+      {
+        "id": "sec-headings",
+        "title": "Заголовки и «лестница смысла»"
+      },
+      {
+        "id": "sec-flow",
+        "title": "Поток текста: абзацы и разделители"
+      },
+      {
+        "id": "sec-inline",
+        "title": "Инлайн‑смысл: выделения и уточнения"
+      },
+      {
+        "id": "sec-lists",
+        "title": "Списки: ul, ol и dl"
+      },
+      {
+        "id": "sec-code",
+        "title": "Код и ввод с клавиатуры"
+      },
+      {
+        "id": "sec-quotes",
+        "title": "Цитаты и отсылки"
+      },
+      {
+        "id": "sec-practice",
+        "title": "Практика"
+      },
+      {
+        "id": "sec-check",
+        "title": "Самопроверка"
+      },
+      {
+        "id": "sec-glossary",
+        "title": "Глоссарий"
+      }
+    ]
+  },
+  {
+    "id": "02-ssylki-i-izobrazheniya",
+    "title": "Ссылки и изображения: адреса, смысл и ответственность",
+    "eyebrow": "Глава 2 / 5",
+    "lede": "Эта глава соответствует вашей папке <code>../../../html/02-urok-ssylki-i-izobrazheniya/</code>. Мы разберём ссылки как <strong>контракт перехода</strong>, изображения как <strong>носители смысла или декора</strong>, а также практические приёмы безопасности и доступности.",
+    "toc": [
+      {
+        "id": "sec-url",
+        "title": "URL и пути: относительные и абсолютные"
+      },
+      {
+        "id": "sec-a",
+        "title": "Элемент a: href, rel, target, download"
+      },
+      {
+        "id": "sec-text",
+        "title": "Текст ссылки и доступность"
+      },
+      {
+        "id": "sec-frag",
+        "title": "Якоря и навигация внутри страницы"
+      },
+      {
+        "id": "sec-img",
+        "title": "img: alt, размеры, loading, decoding"
+      },
+      {
+        "id": "sec-picture",
+        "title": "picture и source"
+      },
+      {
+        "id": "sec-figure",
+        "title": "figure и figcaption"
+      },
+      {
+        "id": "sec-practice",
+        "title": "Практика"
+      },
+      {
+        "id": "sec-check",
+        "title": "Самопроверка"
+      },
+      {
+        "id": "sec-glossary",
+        "title": "Глоссарий"
+      }
+    ]
+  },
+  {
+    "id": "03-spiski-i-tablicy",
+    "title": "Списки и таблицы: порядок, соседство и связь данных",
+    "eyebrow": "Глава 3 / 5",
+    "lede": "Эта глава соответствует <code>../../../html/03-urok-spiski-i-tablicy-razmetka/</code>. Здесь важно развести три разные задачи: <strong>перечислить</strong>, <strong>упорядочить</strong> и <strong>сопоставить заголовки с ячейками</strong>.",
+    "toc": [
+      {
+        "id": "sec-ul",
+        "title": "ul и вложенность"
+      },
+      {
+        "id": "sec-ol",
+        "title": "ol: порядок, start, reversed"
+      },
+      {
+        "id": "sec-dl",
+        "title": "dl: термины и определения"
+      },
+      {
+        "id": "sec-table",
+        "title": "Таблицы: thead/tbody и заголовки"
+      },
+      {
+        "id": "sec-scope",
+        "title": "scope и headers"
+      },
+      {
+        "id": "sec-span",
+        "title": "rowspan/colspan"
+      },
+      {
+        "id": "sec-antipatterns",
+        "title": "Антипаттерны"
+      },
+      {
+        "id": "sec-practice",
+        "title": "Практика"
+      },
+      {
+        "id": "sec-check",
+        "title": "Самопроверка"
+      },
+      {
+        "id": "sec-glossary",
+        "title": "Глоссарий"
+      }
+    ]
+  },
+  {
+    "id": "04-formy-i-media",
+    "title": "Формы и медиа: ввод, проверка и встраивание",
+    "eyebrow": "Глава 4 / 5",
+    "lede": "Эта глава соответствует <code>../../../html/04-urok-formy-multimedia-i-embed/</code>. Формы — это контракт между пользователем и сервером (или клиентским кодом). Медиа — отдельная зона ответственности: автозапуск, субтитры, фолбэки.",
+    "toc": [
+      {
+        "id": "sec-form-basics",
+        "title": "form, method, action, name"
+      },
+      {
+        "id": "sec-label",
+        "title": "label и связь с полем"
+      },
+      {
+        "id": "sec-input-types",
+        "title": "Типы input и когда какой"
+      },
+      {
+        "id": "sec-textarea-select",
+        "title": "textarea, select, datalist"
+      },
+      {
+        "id": "sec-validation",
+        "title": "Валидация: required, pattern, сообщения"
+      },
+      {
+        "id": "sec-fieldset",
+        "title": "fieldset и legend"
+      },
+      {
+        "id": "sec-media",
+        "title": "audio и video"
+      },
+      {
+        "id": "sec-embed",
+        "title": "iframe и осторожность"
+      },
+      {
+        "id": "sec-practice",
+        "title": "Практика"
+      },
+      {
+        "id": "sec-check",
+        "title": "Самопроверка"
+      },
+      {
+        "id": "sec-glossary",
+        "title": "Глоссарий"
+      }
+    ]
+  },
+  {
+    "id": "05-struktura-stranicy",
+    "title": "Структура страницы: каркас, ориентиры и смысл блоков",
+    "eyebrow": "Глава 5 / 5",
+    "lede": "Эта глава соответствует <code>../../../html/05-urok-tablicy-i-formy-struktura/</code>. Цель — собрать <strong>предсказуемый скелет</strong>: чтобы и браузер, и вспомогательные технологии, и ваше будущее «я через полгода» понимали, где что лежит.",
+    "toc": [
+      {
+        "id": "sec-doctype",
+        "title": "DOCTYPE, html, lang"
+      },
+      {
+        "id": "sec-head",
+        "title": "head: метаданные, title, viewport"
+      },
+      {
+        "id": "sec-landmarks",
+        "title": "Landmarks: header, nav, main, footer"
+      },
+      {
+        "id": "sec-article-section",
+        "title": "article vs section"
+      },
+      {
+        "id": "sec-aside",
+        "title": "aside: когда уместен"
+      },
+      {
+        "id": "sec-one-main",
+        "title": "Ровно один main"
+      },
+      {
+        "id": "sec-skip",
+        "title": "Пропуск навигации"
+      },
+      {
+        "id": "sec-template",
+        "title": "Шаблон «учебной страницы»"
+      },
+      {
+        "id": "sec-practice",
+        "title": "Практика"
+      },
+      {
+        "id": "sec-check",
+        "title": "Самопроверка"
+      },
+      {
+        "id": "sec-glossary",
+        "title": "Глоссарий"
+      }
+    ]
+  }
+]

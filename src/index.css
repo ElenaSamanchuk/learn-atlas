@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-page text-ink antialiased;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(61 214 198 / 0.08), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 0%, rgba(124 156 255 / 0.06), transparent);
+    min-height: 100vh;
+  }
+
+  ::selection {
+    @apply bg-accent/30 text-ink;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply rounded-2xl border border-line bg-surface/80 backdrop-blur-md;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-4 py-2.5 text-sm font-semibold text-page transition hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-line bg-transparent px-4 py-2.5 text-sm font-medium text-muted transition hover:border-accent/40 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent;
+  }
+
+  .learn-prose {
+    @apply prose prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-h2:mt-12 prose-h2:border-t prose-h2:border-line prose-h2:pt-8 prose-h2:text-2xl prose-h3:mt-8 prose-h3:text-lg prose-p:text-muted prose-p:leading-relaxed prose-a:text-accent prose-a:no-underline hover:prose-a:underline prose-strong:text-ink prose-code:rounded prose-code:bg-elevated prose-code:px-1.5 prose-code:py-0.5 prose-code:text-accent prose-code:before:content-none prose-code:after:content-none prose-pre:rounded-xl prose-pre:border prose-pre:border-line prose-pre:bg-elevated prose-li:text-muted prose-th:text-ink prose-th:font-semibold prose-td:text-muted;
+  }
+
+  .learn-prose .callout-tip,
+  .learn-prose .callout-warn {
+    @apply my-6 rounded-xl border px-4 py-3 text-sm leading-relaxed;
+  }
+
+  .learn-prose .callout-tip {
+    @apply border-accent/30 bg-accent-soft text-ink;
+  }
+
+  .learn-prose .callout-warn {
+    @apply border-amber-400/30 bg-amber-400/10 text-ink;
+  }
+
+  .learn-prose .example {
+    @apply my-6 overflow-hidden rounded-xl border border-line bg-elevated;
+  }
+
+  .learn-prose .example__title {
+    @apply border-b border-line px-4 py-2 text-xs font-semibold uppercase tracking-wider text-muted;
+  }
+
+  .learn-prose .example pre {
+    @apply m-0 rounded-none border-0 bg-transparent p-4 text-sm;
+  }
+
+  .learn-prose table {
+    @apply my-6 w-full overflow-hidden rounded-xl border border-line text-sm;
+  }
+
+  .learn-prose thead {
+    @apply bg-elevated;
+  }
+
+  .learn-prose th,
+  .learn-prose td {
+    @apply border border-line px-4 py-2.5 text-left align-top;
+  }
+
+  .learn-prose details {
+    @apply my-4 rounded-xl border border-line bg-elevated/60;
+  }
+
+  .learn-prose summary {
+    @apply cursor-pointer px-4 py-3 font-medium text-ink;
+  }
+
+  .learn-prose details > *:not(summary) {
+    @apply px-4 pb-4;
+  }
+
+  .learn-prose .chapter-nav {
+    @apply mt-12 flex items-center justify-between gap-4 border-t border-line pt-8;
+  }
+
+  .learn-prose .chapter-nav a {
+    @apply font-medium;
+  }
+
+  .learn-prose dl {
+    @apply space-y-3;
+  }
+
+  .learn-prose dt {
+    @apply font-semibold text-ink;
+  }
+
+  .learn-prose dd {
+    @apply ml-0 text-muted;
+  }
+}
